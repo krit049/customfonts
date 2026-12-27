@@ -97,6 +97,11 @@
       "name": "Sriracha",
       "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Sriracha_patched.ttf",
       "format": "truetype"
+    },
+    {
+      "name": "mei",
+      "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/mei.ttf",
+      "format": "truetype"
     }
   ]
 }
