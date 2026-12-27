@@ -72,6 +72,31 @@
       "name": "Minecraft Fixed",
       "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Minecraft_fixed.ttf",
       "format": "truetype"
+    },
+    {
+      "name": "Itim",
+      "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Itim_patched.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "Mali",
+      "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Mali_patched.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "Kanit",
+      "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Kanit_patched.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "Sarabun",
+      "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Sarabun_patched.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "Sriracha",
+      "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Sriracha_patched.ttf",
+      "format": "truetype"
     }
   ]
 }
