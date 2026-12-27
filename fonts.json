@@ -67,6 +67,11 @@
       "name": "Minecraft Spaced",
       "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Minecraft_spaced.ttf",
       "format": "truetype"
+    },
+    {
+      "name": "Minecraft Fixed",
+      "url": "https://github.com/krit049/customfonts/raw/refs/heads/main/fonts/Minecraft_fixed.ttf",
+      "format": "truetype"
     }
   ]
 }
